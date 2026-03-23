@@ -1,0 +1,11 @@
+{
+  "id": "sts-2-sovereignblade-ignore-damagecap",
+  "name": "君王之剑无视限伤",
+  "author": "草之爹",
+  "description": "君王之剑无视限伤",
+  "version": "v1.0.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
